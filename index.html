@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WuWa Scrapbook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>WuWa Scrapbook</h1>
+    <p class="subtitle">Koleksi karakter Wuthering Waves</p>
+  </header>
+
+  <main>
+    <div class="controls">
+      <input type="search" id="search" placeholder="Cari nama karakter...">
+      <select id="filter-element">
+        <option value="">Semua Element</option>
+      </select>
+      <select id="filter-rarity">
+        <option value="">Semua Rarity</option>
+        <option value="5">5★</option>
+        <option value="4">4★</option>
+      </select>
+    </div>
+
+    <div id="grid" class="grid"></div>
+    <p id="empty" class="empty" hidden>Tidak ada karakter yang cocok.</p>
+  </main>
+
+  <footer>
+    <p>Unofficial fan site. Wuthering Waves © Kuro Games.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
