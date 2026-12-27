@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,24 +9,24 @@
 <body>
   <header>
     <h1>WuWa Scrapbook</h1>
-    <p class="subtitle">Koleksi karakter Wuthering Waves</p>
+    <p class="subtitle">Wuthering Waves Resonators Collection</p>
   </header>
 
   <main>
     <div class="controls">
-      <input type="search" id="search" placeholder="Cari nama karakter...">
-      <select id="filter-element">
-        <option value="">Semua Element</option>
+      <input type="search" id="search" placeholder="Search for a resonator name...">
+      <select id="filter-attribute">
+        <option value="">All Attributes</option>
       </select>
       <select id="filter-rarity">
-        <option value="">Semua Rarity</option>
-        <option value="5">5★</option>
-        <option value="4">4★</option>
+        <option value="">All Rarities</option>
+        <option value="5">5 Stars</option>
+        <option value="4">4 Stars</option>
       </select>
     </div>
 
     <div id="grid" class="grid"></div>
-    <p id="empty" class="empty" hidden>Tidak ada karakter yang cocok.</p>
+    <p id="empty" class="empty" hidden>No matching characters.</p>
   </main>
 
   <footer>
