@@ -1,0 +1,450 @@
+[
+  {
+    "id": "aalto",
+    "name": "Aalto",
+    "attribute": "Aero",
+    "weapon": "Pistols",
+    "rarity": 4,
+    "image": "images/aalto.webp"
+  },
+  {
+    "id": "aemeath",
+    "name": "Aemeath",
+    "attribute": "Fusion",
+    "weapon": "Sword",
+    "rarity": 5,
+    "image": "images/aemeath.webp"
+  },
+  {
+    "id": "augusta",
+    "name": "Augusta",
+    "attribute": "Electro",
+    "weapon": "Broadblade",
+    "rarity": 5,
+    "image": "images/augusta.webp"
+  },
+  {
+    "id": "baizhi",
+    "name": "Baizhi",
+    "attribute": "Glacio",
+    "weapon": "Rectifier",
+    "rarity": 4,
+    "image": "images/baizhi.webp"
+  },
+  {
+    "id": "brant",
+    "name": "Brant",
+    "attribute": "Fusion",
+    "weapon": "Sword",
+    "rarity": 5,
+    "image": "images/brant.webp"
+  },
+  {
+    "id": "buling",
+    "name": "Buling",
+    "attribute": "Electro",
+    "weapon": "Rectifier",
+    "rarity": 4,
+    "image": "images/buling.webp"
+  },
+  {
+    "id": "calcharo",
+    "name": "Calcharo",
+    "attribute": "Electro",
+    "weapon": "Broadblade",
+    "rarity": 5,
+    "image": "images/calcharo.webp"
+  },
+  {
+    "id": "camellya",
+    "name": "Camellya",
+    "attribute": "Havoc",
+    "weapon": "Sword",
+    "rarity": 5,
+    "image": "images/camellya.webp"
+  },
+  {
+    "id": "cantarella",
+    "name": "Cantarella",
+    "attribute": "Havoc",
+    "weapon": "Rectifier",
+    "rarity": 5,
+    "image": "images/cantarella.webp"
+  },
+  {
+    "id": "carlotta",
+    "name": "Carlotta",
+    "attribute": "Glacio",
+    "weapon": "Pistols",
+    "rarity": 5,
+    "image": "images/carlotta.webp"
+  },
+  {
+    "id": "cartethyia",
+    "name": "Cartethyia",
+    "attribute": "Aero",
+    "weapon": "Sword",
+    "rarity": 5,
+    "image": "images/cartethyia.webp"
+  },
+  {
+    "id": "changli",
+    "name": "Changli",
+    "attribute": "Fusion",
+    "weapon": "Sword",
+    "rarity": 5,
+    "image": "images/changli.webp"
+  },
+  {
+    "id": "chisa",
+    "name": "Chisa",
+    "attribute": "Havoc",
+    "weapon": "Broadblade",
+    "rarity": 5,
+    "image": "images/chisa.webp"
+  },
+  {
+    "id": "chixia",
+    "name": "Chixia",
+    "attribute": "Fusion",
+    "weapon": "Pistols",
+    "rarity": 4,
+    "image": "images/chixia.webp"
+  },
+  {
+    "id": "ciaccona",
+    "name": "Ciaccona",
+    "attribute": "Aero",
+    "weapon": "Pistols",
+    "rarity": 5,
+    "image": "images/ciaccona.webp"
+  },
+  {
+    "id": "danjin",
+    "name": "Danjin",
+    "attribute": "Havoc",
+    "weapon": "Sword",
+    "rarity": 4,
+    "image": "images/danjin.webp"
+  },
+  {
+    "id": "denia",
+    "name": "Denia",
+    "attribute": "Fusion",
+    "weapon": "Rectifier",
+    "rarity": 5,
+    "image": "images/denia.webp"
+  },
+  {
+    "id": "encore",
+    "name": "Encore",
+    "attribute": "Fusion",
+    "weapon": "Rectifier",
+    "rarity": 5,
+    "image": "images/encore.webp"
+  },
+  {
+    "id": "galbrena",
+    "name": "Galbrena",
+    "attribute": "Fusion",
+    "weapon": "Pistols",
+    "rarity": 5,
+    "image": "images/galbrena.webp"
+  },
+  {
+    "id": "hiyuki",
+    "name": "Hiyuki",
+    "attribute": "Glacio",
+    "weapon": "Sword",
+    "rarity": 5,
+    "image": "images/hiyuki.webp"
+  },
+  {
+    "id": "hsin",
+    "name": "Hsin",
+    "attribute": "Electro",
+    "weapon": "Rectifier",
+    "rarity": 5,
+    "image": "images/hsin.webp"
+  },
+  {
+    "id": "iuno",
+    "name": "Iuno",
+    "attribute": "Aero",
+    "weapon": "Gauntlets",
+    "rarity": 5,
+    "image": "images/iuno.webp"
+  },
+  {
+    "id": "jianxin",
+    "name": "Jianxin",
+    "attribute": "Aero",
+    "weapon": "Gauntlets",
+    "rarity": 5,
+    "image": "images/jianxin.webp"
+  },
+  {
+    "id": "jingran",
+    "name": "Jingran",
+    "attribute": "Fusion",
+    "weapon": "Broadblade",
+    "rarity": 5,
+    "image": "images/jingran.webp"
+  },
+  {
+    "id": "jinhsi",
+    "name": "Jinhsi",
+    "attribute": "Spectro",
+    "weapon": "Broadblade",
+    "rarity": 5,
+    "image": "images/jinhsi.webp"
+  },
+  {
+    "id": "jiyan",
+    "name": "Jiyan",
+    "attribute": "Aero",
+    "weapon": "Broadblade",
+    "rarity": 5,
+    "image": "images/jiyan.webp"
+  },
+  {
+    "id": "lily",
+    "name": "Lily",
+    "attribute": "Spectro",
+    "weapon": "Pistols",
+    "rarity": 5,
+    "image": "images/lily.webp"
+  },
+  {
+    "id": "lingyang",
+    "name": "Lingyang",
+    "attribute": "Glacio",
+    "weapon": "Gauntlets",
+    "rarity": 5,
+    "image": "images/lingyang.webp"
+  },
+  {
+    "id": "lucy",
+    "name": "Lucy",
+    "attribute": "Spectro",
+    "weapon": "Pistols",
+    "rarity": 5,
+    "image": "images/lucy.webp"
+  },
+  {
+    "id": "lumi",
+    "name": "Lumi",
+    "attribute": "Electro",
+    "weapon": "Broadblade",
+    "rarity": 4,
+    "image": "images/lumi.webp"
+  },
+  {
+    "id": "lupa",
+    "name": "Lupa",
+    "attribute": "Fusion",
+    "weapon": "Broadblade",
+    "rarity": 5,
+    "image": "images/lupa.webp"
+  },
+  {
+    "id": "luuk-herssen",
+    "name": "Luuk Herssen",
+    "attribute": "Spectro",
+    "weapon": "Gauntlets",
+    "rarity": 5,
+    "image": "images/luuk-herssen.webp"
+  },
+  {
+    "id": "lynae",
+    "name": "Lynae",
+    "attribute": "Spectro",
+    "weapon": "Pistols",
+    "rarity": 5,
+    "image": "images/lynae.webp"
+  },
+  {
+    "id": "mornye",
+    "name": "Mornye",
+    "attribute": "Fusion",
+    "weapon": "Broadblade",
+    "rarity": 5,
+    "image": "images/mornye.webp"
+  },
+  {
+    "id": "mortefi",
+    "name": "Mortefi",
+    "attribute": "Fusion",
+    "weapon": "Pistols",
+    "rarity": 4,
+    "image": "images/mortefi.webp"
+  },
+  {
+    "id": "phoebe",
+    "name": "Phoebe",
+    "attribute": "Spectro",
+    "weapon": "Rectifier",
+    "rarity": 5,
+    "image": "images/phoebe.webp"
+  },
+  {
+    "id": "phrolova",
+    "name": "Phrolova",
+    "attribute": "Havoc",
+    "weapon": "Rectifier",
+    "rarity": 5,
+    "image": "images/phrolova.webp"
+  },
+  {
+    "id": "qingxiao",
+    "name": "Qingxiao",
+    "attribute": "Aero",
+    "weapon": "Sword",
+    "rarity": 5,
+    "image": "images/qingxiao.webp"
+  },
+  {
+    "id": "qiuyuan",
+    "name": "Qiuyuan",
+    "attribute": "Aero",
+    "weapon": "Sword",
+    "rarity": 5,
+    "image": "images/qiuyuan.webp"
+  },
+  {
+    "id": "rebecca",
+    "name": "Rebecca",
+    "attribute": "Electro",
+    "weapon": "Pistols",
+    "rarity": 5,
+    "image": "images/rebecca.webp"
+  },
+  {
+    "id": "roccia",
+    "name": "Roccia",
+    "attribute": "Havoc",
+    "weapon": "Gauntlets",
+    "rarity": 5,
+    "image": "images/roccia.webp"
+  },
+  {
+    "id": "sanhua",
+    "name": "Sanhua",
+    "attribute": "Glacio",
+    "weapon": "Sword",
+    "rarity": 4,
+    "image": "images/sanhua.webp"
+  },
+  {
+    "id": "shorekeeper",
+    "name": "Shorekeeper",
+    "attribute": "Spectro",
+    "weapon": "Rectifier",
+    "rarity": 5,
+    "image": "images/shorekeeper.webp"
+  },
+  {
+    "id": "sigrika",
+    "name": "Sigrika",
+    "attribute": "Aero",
+    "weapon": "Gauntlets",
+    "rarity": 5,
+    "image": "images/sigrika.webp"
+  },
+  {
+    "id": "suisui",
+    "name": "Suisui",
+    "attribute": "Glacio",
+    "weapon": "Rectifier",
+    "rarity": 5,
+    "image": "images/suisui.webp"
+  },
+  {
+    "id": "suoming",
+    "name": "Suoming",
+    "attribute": "Electro",
+    "weapon": "Sword",
+    "rarity": 5,
+    "image": "images/suoming.webp"
+  },
+  {
+    "id": "taoqi",
+    "name": "Taoqi",
+    "attribute": "Havoc",
+    "weapon": "Broadblade",
+    "rarity": 4,
+    "image": "images/taoqi.webp"
+  },
+  {
+    "id": "verina",
+    "name": "Verina",
+    "attribute": "Spectro",
+    "weapon": "Rectifier",
+    "rarity": 5,
+    "image": "images/verina.webp"
+  },
+  {
+    "id": "xiangli-yao",
+    "name": "Xiangli Yao",
+    "attribute": "Electro",
+    "weapon": "Gauntlets",
+    "rarity": 5,
+    "image": "images/xiangli-yao.webp"
+  },
+  {
+    "id": "yangyang",
+    "name": "Yangyang",
+    "attribute": "Aero",
+    "weapon": "Sword",
+    "rarity": 4,
+    "image": "images/yangyang.webp"
+  },
+  {
+    "id": "yangyang-xuanling",
+    "name": "Yangyang: Xuanling",
+    "attribute": "Havoc",
+    "weapon": "Sword",
+    "rarity": 5,
+    "image": "images/yangyang-xuanling.webp"
+  },
+  {
+    "id": "yinlin",
+    "name": "Yinlin",
+    "attribute": "Electro",
+    "weapon": "Rectifier",
+    "rarity": 5,
+    "image": "images/yinlin.webp"
+  },
+  {
+    "id": "youhu",
+    "name": "Youhu",
+    "attribute": "Glacio",
+    "weapon": "Gauntlets",
+    "rarity": 4,
+    "image": "images/youhu.webp"
+  },
+  {
+    "id": "yuanwu",
+    "name": "Yuanwu",
+    "attribute": "Electro",
+    "weapon": "Gauntlets",
+    "rarity": 4,
+    "image": "images/yuanwu.webp"
+  },
+  {
+    "id": "zani",
+    "name": "Zani",
+    "attribute": "Spectro",
+    "weapon": "Gauntlets",
+    "rarity": 5,
+    "image": "images/zani.webp"
+  },
+  {
+    "id": "zhezhi",
+    "name": "Zhezhi",
+    "attribute": "Glacio",
+    "weapon": "Rectifier",
+    "rarity": 5,
+    "image": "images/zhezhi.webp"
+  }
+]
